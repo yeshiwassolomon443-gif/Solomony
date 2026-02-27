@@ -1,0 +1,152 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html{
+    font-size: 300px;
+}
+body{
+    background-color: skyblue;
+    background-image: url("sol3.png");
+    background-repeat: no-repeat;
+    background-size:100%;
+
+}
+header{
+background-color: blue;
+width: 100%;
+font-size: 15px;
+position: fixed;
+top: 0px;
+display: flex;
+text-align: center;
+}
+header li{
+    color: white;
+    font-size: 25px;
+padding-top: 10px;
+    
+}
+a:hover{
+    color: darkorange;
+}
+
+header a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    padding-top: 40px;
+padding-left: 200px;
+padding-bottom: 40px;
+}
+#name{
+    padding-top: 20px;
+    padding-left: 20px;
+    color: aqua;
+    font-size: 50px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+li{
+    list-style: none;
+}
+.text{
+    background-color: teal;
+    height: 35vh;
+    padding-top: 150px;
+    margin: 200px  800px 10px 30px ;
+}
+#home{
+    background-color: aqua;
+    margin-top: 750px;
+    height: 80vh;
+    padding-top: 150px;
+}
+#about{
+    background-color: springgreen;
+    margin-top: 0px;
+    height: 80vh;
+    padding-top: 150px;
+}
+#skill{
+    background-color:yellowgreen;
+    margin-top: 0px;
+    height: 80vh;
+    padding-top: 150px;
+}
+#contuct{
+    background-color: pink;
+    margin-top: 0px;
+    height: 80vh;
+    padding-top: 150px;
+}
+h1,p{
+    text-align: center;
+    font-size: 25px;
+}
+#email{
+    text-decoration: none;
+}
+#email:hover{
+    color: tomato;
+    background-color: turquoise;
+    font-size: 30px;
+}
+@media(max-width:600px){
+    body{
+    background-size: 100% 30%;
+    background-position-x: left;
+    }
+
+header{
+    flex-direction: column;
+    align-items: center;
+    height: 10vh;
+    }
+    #name{
+        margin-left: 0px;
+        padding-left: 0px;
+        margin-right: 390px;
+        align-items: first baseline;
+    }
+    header a{
+        padding-left: 20px;
+        margin-right: 330px;
+        font-size: 15px;
+        padding-top: 10px;
+    }
+    .text{
+        flex-direction: column;
+        margin-top: 300px;
+        height: 10vh;
+        margin-left: 30px;
+        color:aliceblue;
+
+    }
+    #home{
+        
+        flex-direction: column;
+        margin-top: 700px;
+        padding-top: 150px;
+        height: 60vh;
+    }
+    #about{
+        flex-direction: column;
+        margin-top: 0px;
+        padding-top: 150px;
+        height: 60vh;
+    }
+    #skill{
+        flex-direction: column;
+        margin-top: 0px;
+        padding-top: 150px;
+        height: 60vh;
+    }
+    #contuct{
+        flex-direction: column;
+        margin-top: 0px;
+        padding-top: 150px;
+        height: 60vh;
+    }
+}
